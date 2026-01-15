@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MaiKedah Admin Dashboard – Prototype
 
-## Getting Started
+![Status](https://img.shields.io/badge/status-prototype-orange)
+![Type](https://img.shields.io/badge/type-admin%20dashboard-blue)
+![Tech](https://img.shields.io/badge/tech-Next.js%20%7C%20Supabase%20%7C%20Tailwind-purple)
+![Purpose](https://img.shields.io/badge/purpose-academic%20%2F%20portfolio-green)
+![License](https://img.shields.io/badge/license-educational-lightgrey)
 
-First, run the development server:
+## Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This repository contains a **prototype implementation of the MaiKedah Admin Dashboard**, built to support the MaiKedah smart tourism platform. It demonstrates how administrative users can manage tourism data and monitor system-level information through a structured dashboard interface.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project is intended for **academic, learning, and portfolio purposes**, and showcases dashboard design, backend integration, and scalable frontend architecture.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+👉 **Live Admin Dashboard (Prototype):**  
+🔗 https://maikedah-admin.vercel.app/
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Project Purpose
 
-To learn more about Next.js, take a look at the following resources:
+Modern tourism platforms require structured data management and visibility into destinations and system usage. The MaiKedah Admin Dashboard aims to:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Manage tourism-related data such as places and categories
+- Provide a centralized admin interface
+- Lay the groundwork for analytics and reporting features
+- Support the main MaiKedah user-facing application
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This prototype validates the feasibility of an admin system that complements a public tourism application.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## What This Prototype Demonstrates
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Admin dashboard layout and navigation
+- Data management workflows (CRUD-oriented design)
+- Frontend–backend integration using Supabase
+- Modular and scalable project structure
+- Clean UI built with Tailwind CSS
+
+⚠️ Advanced features such as role-based access control, full analytics dashboards, and large-scale reporting are **conceptual or partially implemented** in this prototype.
+
+---
+
+## Tech Stack (Prototype)
+
+- **Frontend:** Next.js (React)
+- **Backend & Database:** Supabase (PostgreSQL, Authentication)
+- **Styling:** Tailwind CSS
+- **Data Handling:** API-based data fetching
+- **Version Control:** Git & GitHub
+- **Deployment:** Vercel
+
+---
+
+## 🔗 Related Repositories & Live Apps
+
+- **MaiKedah – User Application (Live App):**  
+  🔗 https://maikedah.vercel.app/
+
+- **MaiKedah – User App Repository (Prototype):**  
+  🔗 https://github.com/AR-Kamal/AI-TravelPlanner
+
+> The Admin Dashboard prototype is designed to support and extend the functionality of the MaiKedah user-facing application by handling data management and system administration.
+
+---
+
+## Purpose of This Repository
+
+This repository is intended for:
+- Demonstrating admin dashboard and full-stack development skills
+- Academic evaluation and documentation
+- Showcasing system design and data-driven thinking
+- Reference for future production-ready implementations
+
+---
+
+## ⚠️ Disclaimer
+
+This codebase represents a **prototype only**. It is not production-ready and does not fully reflect the final system that may be developed in future iterations.
+
+---
+
+## 📄 License
+
+This project is provided for **educational and demonstration purposes only**.
+
