@@ -44,8 +44,8 @@ This prototype validates the feasibility of an admin system that complements a p
 
 ## Tech Stack (Prototype)
 
-- **Frontend:** Next.js (React)
-- **Backend & Database:** Supabase (PostgreSQL, Authentication)
+- **Frontend:** React
+- **Backend & Database:** Supabase (PostgreSQL, Authentication), Next.js
 - **Styling:** Tailwind CSS
 - **Data Handling:** API-based data fetching
 - **Version Control:** Git & GitHub
